@@ -17,7 +17,7 @@ test('renders every landmark section from the original app', async ({
 test('hero renders the default Spanish copy', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('h1')).toHaveText(
-    'Gestiona las Operaciones de Tu Barbería con Eficiencia Total'
+    'Software para administrar tu barbería en Costa Rica'
   );
 });
 
@@ -35,7 +35,7 @@ test('every image has non-empty alt text', async ({ page }) => {
 test('structured data is present and parses as JSON-LD', async ({ page }) => {
   await page.goto('/');
   const json = await page.locator('#structured-data').textContent();
-  const data = JSON.parse(json);
+  const data = JSON.parse(json)['@graph'][2];
   expect(data['@type']).toBe('SoftwareApplication');
   expect(data.name).toBe('Barbershop Studio App');
 });
@@ -45,6 +45,5 @@ test('structured data carries no fabricated aggregateRating', async ({
 }) => {
   await page.goto('/');
   const json = await page.locator('#structured-data').textContent();
-  const data = JSON.parse(json);
-  expect(data.aggregateRating).toBeUndefined();
+  expect(json).not.toMatch(/aggregateRating|"review"/);
 });

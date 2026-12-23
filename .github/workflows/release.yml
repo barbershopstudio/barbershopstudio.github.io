@@ -27,6 +27,8 @@ jobs:
         run: |
           mkdir -p dist
           cp -r index.html 404.html css js images \
+            agenda-para-barberias como-administrar-una-barberia \
+            precios reportes-para-barberias \
             favicon.ico manifest.json robots.txt sitemap.xml \
             dist/
           tar -czf "build-${{ github.ref_name }}.tar.gz" -C dist .

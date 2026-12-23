@@ -91,3 +91,109 @@ for (const workflow of ['ci-cd.yml', 'release.yml']) {
       assert.ok(existsSync(new URL(path, ROOT)), `${path} does not exist`);
   });
 }
+
+const home = pages.find(page => page.file === 'index.html');
+const subpages = indexable.filter(page => page !== home);
+
+test('the home page says what it is and where', () => {
+  const h1 = home.html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)[1];
+  for (const text of [home.title, h1]) {
+    assert.match(text, /barber[ií]as?/i);
+    assert.match(text, /Costa Rica/);
+  }
+});
+
+test('structured data names the site, the company and the product', () => {
+  const graph = JSON.parse(
+    home.html.match(/id="structured-data"[^>]*>([\s\S]*?)<\/script>/)[1]
+  )['@graph'];
+  assert.deepEqual(
+    graph.map(node => node['@type']),
+    ['WebSite', 'Organization', 'SoftwareApplication']
+  );
+  for (const offer of graph[2].offers) {
+    assert.equal(offer.priceSpecification.unitCode, 'MON');
+    assert.equal(offer.priceSpecification.price, offer.price);
+  }
+});
+
+// Reads width and height from the JPEG itself.
+function jpegSize(path) {
+  const data = readFileSync(new URL(path, ROOT));
+  for (let i = 2; i < data.length; i += 2 + data.readUInt16BE(i + 2))
+    if (data[i + 1] >= 0xc0 && data[i + 1] <= 0xc2)
+      return [data.readUInt16BE(i + 7), data.readUInt16BE(i + 5)];
+}
+
+// width and height of a lossy WebP.
+function webpSize(path) {
+  const data = readFileSync(new URL(path, ROOT));
+  assert.equal(data.toString('latin1', 12, 16), 'VP8 ', path);
+  return [data.readUInt16LE(26) & 0x3fff, data.readUInt16LE(28) & 0x3fff];
+}
+
+for (const page of pages) {
+  test(`${page.file}: links and files exist, images declare their shape`, () => {
+    const base = page.file.replace(/index\.html$|404\.html$/, '');
+    const local = [...page.html.matchAll(/\s(?:href|src)="([^"]+)"/g)]
+      .map(match => match[1])
+      .filter(url => !/^(https?:|mailto:|#)/.test(url));
+    for (const url of local) {
+      const path = url.split('#')[0];
+      const file = path.startsWith('/') ? path.slice(1) : base + path;
+      const target =
+        file === '' || file.endsWith('/') ? `${file}index.html` : file;
+      assert.ok(existsSync(new URL(target, ROOT)), `${url} is broken`);
+    }
+    for (const [tag] of page.html.matchAll(/<img[^>]*>/g)) {
+      const attr = name => tag.match(new RegExp(`${name}="([^"]*)"`))?.[1];
+      assert.ok(attr('alt'), tag);
+      const [width, height] = webpSize(attr('src').replace(/^\//, ''));
+      const declared = Number(attr('width')) / Number(attr('height'));
+      assert.ok(Math.abs(declared - width / height) < 0.02, attr('src'));
+    }
+  });
+}
+
+for (const page of indexable) {
+  test(`${page.file}: has a share image of the declared size`, () => {
+    const image = page.html.match(
+      /property="og:image"\s+content="https:\/\/www\.barbershop-studio\.com\/([^"]+)"/
+    )[1];
+    assert.deepEqual(jpegSize(image), [1200, 630]);
+    assert.match(page.html, /og:image:width" content="1200"/);
+    assert.match(page.html, /og:image:height" content="630"/);
+  });
+}
+
+for (const page of subpages) {
+  const path = page.url.slice(SITE.length);
+
+  test(`${page.file}: linked from the home page and links to signup`, () => {
+    assert.ok(home.html.includes(`href="${path}"`));
+    assert.match(
+      page.html,
+      /class="btn[^"]*"\s+href="https:\/\/app\.barbershop-studio\.com\/signup"/
+    );
+  });
+
+  // The header and footer are copied by hand, so they must not drift apart.
+  test(`${page.file}: same header and footer as the other pages`, () => {
+    const shared = html => [
+      html
+        .match(/<nav class="site-nav[\s\S]*?<\/nav>/)[0]
+        .replace('aria-current="page"', ''),
+      html.match(/<footer class="site-footer[\s\S]*?<\/footer>/)[0],
+    ];
+    const compact = html => shared(html).map(part => part.replace(/\s+/g, ''));
+    assert.deepEqual(compact(page.html), compact(subpages[0].html));
+  });
+}
+
+test('prices are the same on every page', () => {
+  const prices = html =>
+    [...new Set(html.match(/₡\d\d,\d{3}\s*<span/g))].map(p => p.slice(0, 7));
+  assert.deepEqual(prices(home.html), ['₡17,000', '₡23,000']);
+  const pricing = pages.find(page => page.file === 'precios/index.html');
+  assert.deepEqual(prices(pricing.html), prices(home.html));
+});

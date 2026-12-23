@@ -122,13 +122,17 @@ jobs:
       - name: Install dependencies
         run: yarn install --frozen-lockfile
 
-      - name: Run Lighthouse CI
+      - name: Stage deployable files
         run: |
-          npm install -g @lhci/cli@0.12.x
-          lhci autorun --collect.staticDistDir=. --collect.url=http://localhost/index.html
-        env:
-          LHCI_GITHUB_APP_TOKEN: ${{ secrets.LHCI_GITHUB_APP_TOKEN || '' }}
-        continue-on-error: true
+          mkdir -p dist
+          cp -r index.html 404.html css js images \
+            agenda-para-barberias como-administrar-una-barberia \
+            precios reportes-para-barberias \
+            favicon.ico manifest.json robots.txt sitemap.xml \
+            dist/
+
+      - name: Run Lighthouse CI
+        run: npx --yes @lhci/cli@0.15.x autorun
 
   # Deploy to GitHub Pages - Only on main branch
   deploy:
@@ -155,6 +159,8 @@ jobs:
         run: |
           mkdir -p dist
           cp -r index.html 404.html css js images \
+            agenda-para-barberias como-administrar-una-barberia \
+            precios reportes-para-barberias \
             favicon.ico manifest.json robots.txt sitemap.xml \
             dist/
 

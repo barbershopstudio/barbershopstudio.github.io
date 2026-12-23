@@ -74,8 +74,11 @@ function applyJsonLd(dict, locale) {
   const script = document.getElementById('structured-data');
   if (!script) return;
   const data = JSON.parse(script.textContent);
-  data.description = dict.meta.jsonLdDescription;
-  data.inLanguage = locale === 'en' ? 'en' : 'es-CR';
+  const app = data['@graph'].find(
+    node => node['@type'] === 'SoftwareApplication'
+  );
+  app.description = dict.meta.jsonLdDescription;
+  app.inLanguage = locale === 'en' ? 'en' : 'es-CR';
   script.textContent = JSON.stringify(data);
 }
 

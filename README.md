@@ -41,7 +41,7 @@ yarn format:check    # Prettier check (used in CI)
 
 ## Build & Deployment
 
-There is no build step. `index.html`, `css/`, `js/`, `images/`, and the loose static files (`favicon.ico`, `manifest.json`, `robots.txt`, `sitemap.xml`, `browserconfig.xml`) at the repo root _are_ the deployed site.
+There is no build step. `index.html`, `404.html`, `css/`, `js/`, `images/`, and the loose static files (`favicon.ico`, `manifest.json`, `robots.txt`, `sitemap.xml`) at the repo root _are_ the deployed site.
 
 `.github/workflows/ci-cd.yml` runs on every push/PR to `main`/`develop`: lint → format:check → unit + Playwright tests → security audit (`yarn audit`) → Lighthouse CI (PRs only) → stage the files above into `dist/` and deploy to GitHub Pages (`main` only). `.github/workflows/release.yml` tars the same file set and creates a GitHub Release on `v*` tags.
 

@@ -16,9 +16,9 @@ function get(obj, path) {
 }
 
 function detectLocale() {
-  const stored = window.localStorage.getItem(STORAGE_KEY);
-  if (stored === 'en' || stored === 'es') return stored;
-  return navigator.language.toLowerCase().startsWith('en') ? 'en' : 'es';
+  // Not navigator.language: crawlers often run in English and would index
+  // English text under the Spanish title. English is a choice, never a guess.
+  return window.localStorage.getItem(STORAGE_KEY) === 'en' ? 'en' : 'es';
 }
 
 function applyText(dict) {

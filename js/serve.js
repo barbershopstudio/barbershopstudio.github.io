@@ -28,7 +28,7 @@ async function resolvePath(urlPath) {
     if (stats.isDirectory()) return join(safePath, 'index.html');
     return safePath;
   } catch {
-    return join(ROOT, 'index.html');
+    return null;
   }
 }
 
@@ -36,14 +36,16 @@ createServer(async (req, res) => {
   const urlPath = req.url.split('?')[0];
   const filePath = await resolvePath(urlPath === '/' ? '/index.html' : urlPath);
   try {
+    if (!filePath) throw new Error('not found');
     const body = await readFile(filePath);
     res.writeHead(200, {
       'Content-Type': TYPES[extname(filePath)] || 'application/octet-stream',
     });
     res.end(body);
   } catch {
-    res.writeHead(404, { 'Content-Type': 'text/plain' });
-    res.end('Not found');
+    // Same as GitHub Pages: unknown paths get 404.html with a real 404.
+    res.writeHead(404, { 'Content-Type': TYPES['.html'] });
+    res.end(await readFile(join(ROOT, '404.html')));
   }
 }).listen(PORT, () => {
   console.log(`Serving ${ROOT} at http://localhost:${PORT}`);

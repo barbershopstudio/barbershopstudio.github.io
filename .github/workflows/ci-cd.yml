@@ -154,8 +154,8 @@ jobs:
       - name: Stage deployable files
         run: |
           mkdir -p dist
-          cp -r index.html css js images \
-            favicon.ico manifest.json robots.txt sitemap.xml browserconfig.xml \
+          cp -r index.html 404.html css js images \
+            favicon.ico manifest.json robots.txt sitemap.xml \
             dist/
 
       - name: Upload site

@@ -26,8 +26,8 @@ jobs:
       - name: Stage deployable files
         run: |
           mkdir -p dist
-          cp -r index.html css js images \
-            favicon.ico manifest.json robots.txt sitemap.xml browserconfig.xml \
+          cp -r index.html 404.html css js images \
+            favicon.ico manifest.json robots.txt sitemap.xml \
             dist/
           tar -czf "build-${{ github.ref_name }}.tar.gz" -C dist .
 

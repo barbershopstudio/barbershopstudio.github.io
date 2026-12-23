@@ -15,10 +15,10 @@
     />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Barbershop Studio App - Sistema de Gestión para Barberías</title>
+    <title>Software para barberías en Costa Rica | Barbershop Studio App</title>
     <meta
       name="description"
-      content="Sistema de gestión para barberías: agenda sin choques de horario, registro de servicios, reportes por barbero y pago por SINPE Móvil. Regístrate en línea."
+      content="Agenda sin choques de horario, control de efectivo y SINPE, y reportes por barbero. Desde ₡17,000 al mes. Registra tu barbería en línea."
     />
     <meta name="application-name" content="Barbershop Studio App" />
     <link rel="author" href="https://geovannycordero.com" />
@@ -37,24 +37,24 @@
 
     <meta
       property="og:title"
-      content="Barbershop Studio App - Sistema de Gestión para Barberías"
+      content="Software para barberías en Costa Rica | Barbershop Studio App"
     />
     <meta
       property="og:description"
-      content="Agenda de citas, registro de servicios con cliente y método de pago, y reportes por barbero. Regístrate en línea y paga por SINPE Móvil."
+      content="Agenda sin choques de horario, control de efectivo y SINPE, y reportes por barbero. Desde ₡17,000 al mes. Registra tu barbería en línea."
     />
     <meta property="og:url" content="https://www.barbershop-studio.com/" />
     <meta property="og:site_name" content="Barbershop Studio App" />
     <meta property="og:locale" content="es_CR" />
     <meta
       property="og:image"
-      content="https://www.barbershop-studio.com/images/design-mode/main_logo.jpeg"
+      content="https://www.barbershop-studio.com/images/compartir.jpg"
     />
-    <meta property="og:image:width" content="1920" />
-    <meta property="og:image:height" content="1600" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Barbershop Studio App - Sistema de Gestión para Barberías"
+      content="Software para barberías en Costa Rica | Barbershop Studio App"
     />
     <meta property="og:type" content="website" />
 
@@ -62,15 +62,15 @@
     <meta name="twitter:creator" content="@geovannycordero" />
     <meta
       name="twitter:title"
-      content="Barbershop Studio App - Sistema de Gestión para Barberías"
+      content="Software para barberías en Costa Rica | Barbershop Studio App"
     />
     <meta
       name="twitter:description"
-      content="Agenda de citas, registro de servicios con cliente y método de pago, y reportes por barbero. Regístrate en línea, pago por SINPE Móvil."
+      content="Agenda sin choques de horario, control de efectivo y SINPE, y reportes por barbero. Desde ₡17,000 al mes. Registra tu barbería en línea."
     />
     <meta
       name="twitter:image"
-      content="https://www.barbershop-studio.com/images/design-mode/main_logo.jpeg"
+      content="https://www.barbershop-studio.com/images/compartir.jpg"
     />
 
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
@@ -82,48 +82,89 @@
     <script type="application/ld+json" id="structured-data">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Barbershop Studio App",
-        "description": "Sistema de gestión para barberías: agenda de citas, registro de servicios con cliente y método de pago, reportes por barbero y control de tu equipo. Regístrate en línea y paga por SINPE Móvil.",
-        "url": "https://www.barbershop-studio.com/",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web Browser",
-        "featureList": [
-          "Agenda de citas por barbero y local con detección de conflictos",
-          "Registro de servicios con cliente y método de pago",
-          "Reportes de ingresos por barbero",
-          "Roles de Administrador y Barbero",
-          "Registro en línea con pago por SINPE Móvil"
-        ],
-        "offers": [
+        "@graph": [
           {
-            "@type": "Offer",
-            "name": "Básico",
-            "price": "17000",
-            "priceCurrency": "CRC",
-            "availability": "https://schema.org/InStock"
+            "@type": "WebSite",
+            "@id": "https://www.barbershop-studio.com/#website",
+            "name": "Barbershop Studio App",
+            "alternateName": "Barbershop Studio",
+            "url": "https://www.barbershop-studio.com/",
+            "inLanguage": "es-CR",
+            "publisher": {
+              "@id": "https://www.barbershop-studio.com/#organization"
+            }
           },
           {
-            "@type": "Offer",
-            "name": "Profesional",
-            "price": "23000",
-            "priceCurrency": "CRC",
-            "availability": "https://schema.org/InStock"
+            "@type": "Organization",
+            "@id": "https://www.barbershop-studio.com/#organization",
+            "name": "Barbershop Studio App",
+            "url": "https://www.barbershop-studio.com/",
+            "logo": "https://www.barbershop-studio.com/images/icon-512.png",
+            "email": "contact.barbershop.studio@gmail.com",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "telephone": "+506-8852-7576",
+              "areaServed": "CR",
+              "availableLanguage": ["es", "en"]
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://www.barbershop-studio.com/#software",
+            "name": "Barbershop Studio App",
+            "description": "Sistema de gestión para barberías: agenda de citas, registro de servicios con cliente y método de pago, reportes por barbero y control de tu equipo. Regístrate en línea y paga por SINPE Móvil.",
+            "url": "https://www.barbershop-studio.com/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web Browser",
+            "featureList": [
+              "Agenda de citas por barbero y local con detección de conflictos",
+              "Registro de servicios con cliente y método de pago",
+              "Reportes de ingresos por barbero",
+              "Roles de Administrador y Barbero",
+              "Registro en línea con pago por SINPE Móvil"
+            ],
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Básico",
+                "price": "17000",
+                "priceCurrency": "CRC",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "17000",
+                  "priceCurrency": "CRC",
+                  "unitCode": "MON"
+                },
+                "url": "https://www.barbershop-studio.com/precios/"
+              },
+              {
+                "@type": "Offer",
+                "name": "Profesional",
+                "price": "23000",
+                "priceCurrency": "CRC",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "23000",
+                  "priceCurrency": "CRC",
+                  "unitCode": "MON"
+                },
+                "url": "https://www.barbershop-studio.com/precios/"
+              }
+            ],
+            "author": {
+              "@type": "Person",
+              "name": "Geovanny Cordero",
+              "url": "https://geovannycordero.com"
+            },
+            "publisher": {
+              "@id": "https://www.barbershop-studio.com/#organization"
+            },
+            "screenshot": "https://www.barbershop-studio.com/images/reportes-ingresos-barberia.webp",
+            "datePublished": "2025-01-27",
+            "inLanguage": "es-CR"
           }
-        ],
-        "author": {
-          "@type": "Person",
-          "name": "Geovanny Cordero",
-          "url": "https://geovannycordero.com"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "Barbershop Studio App"
-        },
-        "screenshot": "/images/design-mode/home_big.png",
-        "softwareVersion": "1.1.0",
-        "datePublished": "2025-01-27",
-        "inLanguage": "es-CR"
+        ]
       }
     </script>
 
@@ -155,26 +196,55 @@
       </button>
     </div>
 
+    <nav
+      class="site-nav container"
+      aria-label="Principal"
+      data-i18n-attr="aria-label:nav.label"
+    >
+      <a class="site-nav__brand" href="/">Barbershop Studio App</a>
+      <ul>
+        <li>
+          <a href="/agenda-para-barberias/" data-i18n="nav.agenda">Agenda</a>
+        </li>
+        <li>
+          <a href="/reportes-para-barberias/" data-i18n="nav.reports"
+            >Reportes</a
+          >
+        </li>
+        <li><a href="/precios/" data-i18n="nav.pricing">Precios</a></li>
+        <li>
+          <a href="/como-administrar-una-barberia/" data-i18n="nav.guide"
+            >Guía</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://app.barbershop-studio.com/auth/signin"
+            data-i18n="nav.signin"
+            >Iniciar sesión</a
+          >
+        </li>
+      </ul>
+    </nav>
+
     <!-- Hero Section -->
     <header class="hero container">
       <div class="hero__inner">
         <img
           class="hero__logo"
-          src="images/design-mode/main_logo.jpeg"
-          width="180"
-          height="180"
+          src="images/logo.webp"
+          width="360"
+          height="360"
           alt="Barbershop Studio App - Sistema de gestión profesional para barberías"
           data-i18n-attr="alt:hero.logoAlt"
         />
         <h1 data-i18n="hero.title">
-          Gestiona las Operaciones de Tu Barbería con Eficiencia Total
+          Software para administrar tu barbería en Costa Rica
         </h1>
         <p class="hero__description" data-i18n="hero.description">
-          Sistema profesional de gestión operativa para barberías. Agenda citas
-          sin choques de horario, registra cada servicio con su cliente y método
-          de pago, genera reportes por barbero y controla cada detalle de tu
-          negocio desde una sola plataforma. Recupera horas de trabajo
-          administrativo y enfócate en lo que realmente importa: tus clientes.
+          Un sistema para barberías con agenda de citas sin choques de horario,
+          registro de cada servicio en efectivo o SINPE, y reportes por barbero.
+          Desde ₡17,000 al mes, sin tarjeta de crédito.
         </p>
         <div class="hero__actions">
           <a
@@ -230,7 +300,7 @@
     <section class="features container" aria-labelledby="features-heading">
       <div class="section-heading">
         <h2 id="features-heading" data-i18n="features.heading">
-          Control Operativo Completo en Tiempo Real
+          Todo lo que incluye el sistema para tu barbería
         </h2>
         <p data-i18n="features.subheading">
           Software diseñado específicamente para simplificar la gestión diaria
@@ -268,7 +338,7 @@
               >
             </span>
             <h3 data-i18n="features.serviceManagement.title">
-              Coordina Servicios al Instante
+              Registro de servicios, efectivo y SINPE
             </h3>
             <p data-i18n="features.serviceManagement.description">
               ¿Pierdes tiempo anotando servicios en papel o tratando de recordar
@@ -361,9 +431,9 @@
           <div class="feature__media feature__media--first">
             <div class="card">
               <img
-                src="images/design-mode/service_tracking.png"
-                width="1280"
-                height="800"
+                src="images/registro-servicios-barberia.webp"
+                width="1600"
+                height="1000"
                 loading="lazy"
                 alt="Lista de servicios del día en la barbería mostrando hora, servicio, nombre del cliente, precio y método de pago (efectivo y SINPE) por cada registro"
                 data-i18n-attr="alt:features.serviceManagement.imageAlt"
@@ -397,7 +467,7 @@
               >
             </span>
             <h3 data-i18n="features.reports.title">
-              Toma Decisiones Basadas en Datos Reales
+              Reportes de ingresos por barbero
             </h3>
             <p data-i18n="features.reports.description">
               Olvídate de las hojas de cálculo y los cálculos manuales. Accede a
@@ -467,13 +537,19 @@
                 >
               </li>
             </ul>
+            <a
+              class="more-link"
+              href="/reportes-para-barberias/"
+              data-i18n="nav.moreReports"
+              >Más sobre los reportes para barberías</a
+            >
           </div>
           <div class="feature__media">
             <div class="card">
               <img
-                src="images/design-mode/reports_large_scree.png"
-                width="800"
-                height="600"
+                src="images/reportes-ingresos-barberia.webp"
+                width="1600"
+                height="1000"
                 loading="lazy"
                 alt="Dashboard de reportes y analytics para barberías mostrando ingresos diarios, distribución de ganancias, servicios por tipo y rendimiento por hora con gráficos interactivos"
                 data-i18n-attr="alt:features.reports.imageAlt"
@@ -582,9 +658,9 @@
           <div class="feature__media feature__media--first">
             <div class="card">
               <img
-                src="images/design-mode/login_with_code.png"
-                width="800"
-                height="600"
+                src="images/acceso-con-codigo.webp"
+                width="900"
+                height="800"
                 loading="lazy"
                 alt="Sistema de autenticación seguro para barbería con verificación por código de 6 dígitos enviado por correo electrónico"
                 data-i18n-attr="alt:features.team.imageAlt"
@@ -619,7 +695,7 @@
               <span data-i18n="appointments.badge">Agenda Integrada</span>
             </span>
             <h3 id="appointments-heading" data-i18n="appointments.title">
-              Cada Cita en Su Lugar, Sin Dobles Reservas
+              Agenda de citas para barberías, sin dobles reservas
             </h3>
             <p data-i18n="appointments.description">
               Agenda citas para cualquier barbero en bloques de 30 minutos y
@@ -707,15 +783,21 @@
                 >
               </li>
             </ul>
+            <a
+              class="more-link"
+              href="/agenda-para-barberias/"
+              data-i18n="nav.moreAgenda"
+              >Más sobre la agenda para barberías</a
+            >
           </div>
           <div class="feature__media">
             <div class="card">
               <img
-                src="images/design-mode/appointments.png"
-                width="1280"
-                height="800"
+                src="images/agenda-citas-barberia.webp"
+                width="1600"
+                height="1000"
                 loading="lazy"
-                alt="Pantalla de citas de la barbería mostrando el detalle de un barbero con dos citas del día, cada una con nombre del cliente, rango de hora, duración y servicio"
+                alt="Pantalla de citas de la barbería mostrando las citas del día de un barbero, cada una con nombre del cliente, rango de hora, duración y servicio"
                 data-i18n-attr="alt:appointments.imageAlt"
               />
             </div>
@@ -1210,6 +1292,11 @@
         <p class="pricing__note" data-i18n="pricing.note">
           Pago manual vía SINPE Móvil — sin tarjeta de crédito
         </p>
+        <p class="pricing__note">
+          <a class="more-link" href="/precios/" data-i18n="nav.morePricing"
+            >Ver qué incluye cada plan</a
+          >
+        </p>
       </div>
     </section>
 
@@ -1411,6 +1498,31 @@
     <footer class="site-footer">
       <div class="container">
         <div class="site-footer__inner">
+          <ul class="site-footer__links">
+            <li>
+              <a href="/agenda-para-barberias/" data-i18n="nav.agenda"
+                >Agenda</a
+              >
+            </li>
+            <li>
+              <a href="/reportes-para-barberias/" data-i18n="nav.reports"
+                >Reportes</a
+              >
+            </li>
+            <li><a href="/precios/" data-i18n="nav.pricing">Precios</a></li>
+            <li>
+              <a href="/como-administrar-una-barberia/" data-i18n="nav.guide"
+                >Guía</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://app.barbershop-studio.com/auth/signin"
+                data-i18n="nav.signin"
+                >Iniciar sesión</a
+              >
+            </li>
+          </ul>
           <p>
             <span data-i18n="footer.developedByPrefix">Desarrollo por:</span>
             <a

@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { translations } from '../../js/translations.js';
 
 function keyPaths(obj, prefix = '') {
@@ -37,9 +38,19 @@ test('array fields have the same length in both locales', () => {
   );
 });
 
-test('default locale (es) matches the current hero copy', () => {
-  assert.equal(
-    translations.es.hero.title,
-    'Gestiona las Operaciones de Tu Barbería con Eficiencia Total'
+// Crawlers read the HTML; visitors get it replaced by translations.js.
+test('the Spanish text in index.html is the one in translations.js', () => {
+  const html = readFileSync(
+    new URL('../../index.html', import.meta.url),
+    'utf8'
   );
+  const clean = text => text.replace(/\s+/g, ' ').trim();
+  const found = [...html.matchAll(/data-i18n="([^"]+)"[^>]*>([^<]*)</g)];
+  assert.ok(found.length > 100);
+  for (const [, path, text] of found) {
+    const expected = path
+      .split('.')
+      .reduce((value, key) => value?.[key], translations.es);
+    assert.equal(clean(text), clean(String(expected)), path);
+  }
 });

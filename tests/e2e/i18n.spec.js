@@ -5,12 +5,12 @@ test('clicking EN swaps the hero copy and persists the choice', async ({
 }) => {
   await page.goto('/');
   await expect(page.locator('h1')).toHaveText(
-    'Gestiona las Operaciones de Tu Barbería con Eficiencia Total'
+    'Software para administrar tu barbería en Costa Rica'
   );
 
   await page.getByRole('button', { name: 'EN' }).click();
   await expect(page.locator('h1')).toHaveText(
-    'Run Your Barbershop Operations With Total Efficiency'
+    'Barbershop management software in Costa Rica'
   );
   await expect(page.getByRole('button', { name: 'EN' })).toHaveAttribute(
     'aria-pressed',
@@ -28,7 +28,7 @@ test('clicking EN swaps the hero copy and persists the choice', async ({
 
   await page.reload();
   await expect(page.locator('h1')).toHaveText(
-    'Run Your Barbershop Operations With Total Efficiency'
+    'Barbershop management software in Costa Rica'
   );
 });
 
@@ -40,6 +40,6 @@ test('switching locale updates the <html lang> and the JSON-LD language', async 
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 
   const json = await page.locator('#structured-data').textContent();
-  const data = JSON.parse(json);
+  const data = JSON.parse(json)['@graph'][2];
   expect(data.inLanguage).toBe('en');
 });

@@ -5,7 +5,7 @@ test('renders the appointments feature block in Spanish', async ({ page }) => {
   const heading = page.locator('#appointments-heading');
   await expect(heading).toBeVisible();
   await expect(heading).toHaveText(
-    'Cada Cita en Su Lugar, Sin Dobles Reservas'
+    'Agenda de citas para barberías, sin dobles reservas'
   );
 });
 
@@ -23,6 +23,6 @@ test('appointments copy switches to English', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'EN' }).click();
   await expect(page.locator('#appointments-heading')).toHaveText(
-    'Every Appointment in Its Place, No Double Bookings'
+    'Appointment calendar for barbershops, no double bookings'
   );
 });

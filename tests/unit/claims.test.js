@@ -1,13 +1,21 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { globSync, readFileSync } from 'node:fs';
 
 const read = path =>
   readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8').replace(
     /\s+/g,
     ' '
   );
-const pages = { html: read('index.html'), copy: read('js/translations.js') };
+const pages = Object.fromEntries(
+  [
+    'js/translations.js',
+    ...globSync(['index.html', '*/index.html'], {
+      cwd: new URL('../../', import.meta.url),
+      exclude: ['node_modules', 'playwright-report', 'dist'],
+    }),
+  ].map(path => [path, read(path)])
+);
 
 // Things the product does not do. Bring a line back only with the feature.
 const FALSE_CLAIMS = [
@@ -18,6 +26,9 @@ const FALSE_CLAIMS = [
   /en los correos|correos del sistema|system's emails|and its emails|emails the system sends/i,
   /inventario|inventory|\bPOS\b/i,
   /7 ?hrs/i,
+  /reservas? (en línea|online)|online booking/i,
+  /recordatorios? autom|automatic reminder/i,
+  /comisi[oó]n|commission/i,
   /Escríbenos para coordinar el pago|Write to us to arrange payment/i,
 ];
 
@@ -33,10 +44,5 @@ for (const [name, text] of Object.entries(pages)) {
 }
 
 test('head has no placeholder verification code or duplicate hreflang', () => {
-  assert.doesNotMatch(pages.html, /google-site-verification|hreflang/);
-});
-
-test('og:image declares the real size of the file', () => {
-  assert.match(pages.html, /og:image:width" content="1920"/);
-  assert.match(pages.html, /og:image:height" content="1600"/);
+  assert.doesNotMatch(pages['index.html'], /google-site-verification|hreflang/);
 });

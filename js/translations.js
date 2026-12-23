@@ -17,12 +17,23 @@ Tengo algunas preguntas antes de registrarme. ¿Me pueden contactar?
 Gracias.`,
     },
   },
+  nav: {
+    label: 'Principal',
+    agenda: 'Agenda',
+    reports: 'Reportes',
+    pricing: 'Precios',
+    guide: 'Guía',
+    signin: 'Iniciar sesión',
+    moreAgenda: 'Más sobre la agenda para barberías',
+    moreReports: 'Más sobre los reportes para barberías',
+    morePricing: 'Ver qué incluye cada plan',
+  },
   hero: {
     logoAlt:
       'Barbershop Studio App - Sistema de gestión profesional para barberías',
-    title: 'Gestiona las Operaciones de Tu Barbería con Eficiencia Total',
+    title: 'Software para administrar tu barbería en Costa Rica',
     description:
-      'Sistema profesional de gestión operativa para barberías. Agenda citas sin choques de horario, registra cada servicio con su cliente y método de pago, genera reportes por barbero y controla cada detalle de tu negocio desde una sola plataforma. Recupera horas de trabajo administrativo y enfócate en lo que realmente importa: tus clientes.',
+      'Un sistema para barberías con agenda de citas sin choques de horario, registro de cada servicio en efectivo o SINPE, y reportes por barbero. Desde ₡17,000 al mes, sin tarjeta de crédito.',
     cta: 'Comenzar Ahora',
     ctaSecondary: 'Ver Cómo Funciona',
   },
@@ -42,12 +53,12 @@ Gracias.`,
     },
   },
   features: {
-    heading: 'Control Operativo Completo en Tiempo Real',
+    heading: 'Todo lo que incluye el sistema para tu barbería',
     subheading:
       'Software diseñado específicamente para simplificar la gestión diaria de tu barbería',
     serviceManagement: {
       badge: 'Gestión de Servicios en Vivo',
-      title: 'Coordina Servicios al Instante',
+      title: 'Registro de servicios, efectivo y SINPE',
       description:
         '¿Pierdes tiempo anotando servicios en papel o tratando de recordar quién atendió a cada cliente y cómo pagó? Con nuestro sistema de gestión para barberías, registra cada servicio en segundos con el nombre del cliente y el método de pago (efectivo, SINPE o PayPal). Cada servicio queda documentado con hora, barbero, precio, cliente y forma de pago, eliminando confusiones y cuadrando la caja al final del día.',
       bullets: [
@@ -61,7 +72,7 @@ Gracias.`,
     },
     reports: {
       badge: 'Reportes Operativos Inteligentes',
-      title: 'Toma Decisiones Basadas en Datos Reales',
+      title: 'Reportes de ingresos por barbero',
       description:
         'Olvídate de las hojas de cálculo y los cálculos manuales. Accede a reportes detallados y analytics que te muestran exactamente cuánto ha generado cada barbero, qué servicios son los más solicitados y en qué horarios tu negocio es más productivo. Identifica oportunidades de mejora, reconoce a tu equipo más eficiente y optimiza tus recursos para maximizar ganancias. Todo actualizado en tiempo real, sin esfuerzo adicional.',
       bullets: [
@@ -91,7 +102,7 @@ Gracias.`,
     subheading:
       'Reserva citas por barbero y por local, con bloques de 30 minutos y control de disponibilidad',
     badge: 'Agenda Integrada',
-    title: 'Cada Cita en Su Lugar, Sin Dobles Reservas',
+    title: 'Agenda de citas para barberías, sin dobles reservas',
     description:
       'Agenda citas para cualquier barbero en bloques de 30 minutos y deja que el sistema bloquee los conflictos de horario antes de que ocurran. El administrador ve un resumen del día con el total de citas por barbero y puede entrar al detalle de cada uno. Los barberos gestionan su propia agenda cuando les das permiso; el resto solo consulta.',
     bullets: [
@@ -101,7 +112,7 @@ Gracias.`,
       'Cada cita guarda cliente, servicio, hora de inicio y fin, y local',
     ],
     imageAlt:
-      'Pantalla de citas de la barbería mostrando el detalle de un barbero con dos citas del día, cada una con nombre del cliente, rango de hora, duración y servicio',
+      'Pantalla de citas de la barbería mostrando las citas del día de un barbero, cada una con nombre del cliente, rango de hora, duración y servicio',
   },
   benefits: {
     heading: 'Beneficios que Transforman Tu Día a Día',
@@ -159,7 +170,7 @@ Gracias.`,
     badge: 'Tu Marca en la App',
     heading: 'Tu Barbería, No un Software Genérico',
     description:
-      'El nombre y el logo de tu barbería aparecen en la barra de navegación en cuanto tu equipo inicia sesión. Tu equipo entra a "tu" plataforma, no a una herramienta cualquiera.',
+      'El nombre y el logo de tu barbería aparecen en la barra de navegación en cuanto tu equipo inicia sesión. Tu equipo entra a «tu» plataforma, no a una herramienta cualquiera.',
     items: [
       {
         title: 'Logo de Tu Barbería',
@@ -235,7 +246,7 @@ Gracias.`,
       },
       {
         q: '¿Qué pasa cuando termina el período pagado?',
-        a: 'La cuenta pasa a "renovación pendiente" y el acceso queda en pausa hasta que renueves. Tienes 3 días de gracia, y puedes renovar desde la misma app: haces el SINPE y subes el comprobante.',
+        a: 'La cuenta pasa a «renovación pendiente» y el acceso queda en pausa hasta que renueves. Tienes 3 días de gracia, y puedes renovar desde la misma app: haces el SINPE y subes el comprobante.',
       },
       {
         q: '¿Puedo poner la marca de mi barbería?',
@@ -287,12 +298,23 @@ I have a few questions before signing up. Could you get in touch?
 Thank you.`,
     },
   },
+  nav: {
+    label: 'Main',
+    agenda: 'Calendar',
+    reports: 'Reports',
+    pricing: 'Pricing',
+    guide: 'Guide',
+    signin: 'Sign in',
+    moreAgenda: 'More about the calendar (in Spanish)',
+    moreReports: 'More about the reports (in Spanish)',
+    morePricing: 'See what each plan includes (in Spanish)',
+  },
   hero: {
     logoAlt:
       'Barbershop Studio App - Professional management system for barbershops',
-    title: 'Run Your Barbershop Operations With Total Efficiency',
+    title: 'Barbershop management software in Costa Rica',
     description:
-      'A professional operations management system for barbershops. Book appointments with no schedule clashes, log every service with its client and payment method, generate per-barber reports, and control every detail of your business from a single platform. Reclaim hours of administrative work and focus on what really matters: your clients.',
+      'A barbershop system with a clash-free appointment calendar, a record of every service in cash or SINPE, and per-barber reports. From ₡17,000 a month, no credit card needed.',
     cta: 'Get Started',
     ctaSecondary: 'See How It Works',
   },
@@ -312,12 +334,12 @@ Thank you.`,
     },
   },
   features: {
-    heading: 'Complete Real-Time Operational Control',
+    heading: 'Everything the system includes for your barbershop',
     subheading:
       "Software designed specifically to simplify your barbershop's daily management",
     serviceManagement: {
       badge: 'Live Service Management',
-      title: 'Coordinate Services Instantly',
+      title: 'Service log, cash and SINPE',
       description:
         "Wasting time jotting down services on paper or trying to remember who served each client and how they paid? With our barbershop management system, log every service in seconds with the client's name and payment method (cash, SINPE, or PayPal). Every service is logged with time, barber, price, client, and payment method, eliminating confusion and balancing the till at the end of the day.",
       bullets: [
@@ -331,7 +353,7 @@ Thank you.`,
     },
     reports: {
       badge: 'Smart Operational Reports',
-      title: 'Make Decisions Based on Real Data',
+      title: 'Income reports per barber',
       description:
         'Forget spreadsheets and manual calculations. Access detailed reports and analytics showing exactly how much each barber has earned, which services are most requested, and when your business is busiest. Spot opportunities for improvement, recognize your most efficient team members, and optimize resources to maximize profit. All updated in real time, with zero extra effort.',
       bullets: [
@@ -361,7 +383,7 @@ Thank you.`,
     subheading:
       'Book appointments per barber and per location, in 30-minute blocks, with availability checks',
     badge: 'Built-in Scheduling',
-    title: 'Every Appointment in Its Place, No Double Bookings',
+    title: 'Appointment calendar for barbershops, no double bookings',
     description:
       'Book appointments for any barber in 30-minute blocks and let the system block schedule conflicts before they happen. The admin sees a daily summary with the appointment count per barber and can drill into each one. Barbers manage their own calendar when you grant them permission; everyone else just views it.',
     bullets: [
@@ -371,7 +393,7 @@ Thank you.`,
       'Each appointment stores client, service, start and end time, and location',
     ],
     imageAlt:
-      "Barbershop appointments screen showing one barber's detail with two appointments for the day, each with client name, time range, duration, and service",
+      "Barbershop appointments screen showing one barber's appointments for the day, each with client name, time range, duration, and service",
   },
   benefits: {
     heading: 'Benefits That Transform Your Day-to-Day',

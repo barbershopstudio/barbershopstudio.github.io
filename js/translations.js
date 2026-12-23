@@ -5,12 +5,12 @@ const es = {
   },
   actions: {
     whatsappMessage:
-      'Hola, me interesa conocer más sobre Studio Barbershop Pro para mi barbería.',
+      'Hola, me interesa conocer más sobre Barbershop Studio App para mi barbería.',
     contactEmail: {
-      subject: 'Consulta sobre Studio Barbershop Pro',
+      subject: 'Consulta sobre Barbershop Studio App',
       body: `Hola,
 
-Me interesa conocer más sobre el sistema Studio Barbershop Pro para mi barbería.
+Me interesa conocer más sobre el sistema Barbershop Studio App para mi barbería.
 
 Tengo algunas preguntas antes de registrarme. ¿Me pueden contactar?
 
@@ -19,7 +19,7 @@ Gracias.`,
   },
   hero: {
     logoAlt:
-      'Studio Barbershop Pro - Sistema de gestión profesional para barberías',
+      'Barbershop Studio App - Sistema de gestión profesional para barberías',
     title: 'Gestiona las Operaciones de Tu Barbería con Eficiencia Total',
     description:
       'Sistema profesional de gestión operativa para barberías. Agenda citas sin choques de horario, registra cada servicio con su cliente y método de pago, genera reportes por barbero y controla cada detalle de tu negocio desde una sola plataforma. Recupera horas de trabajo administrativo y enfócate en lo que realmente importa: tus clientes.',
@@ -29,8 +29,8 @@ Gracias.`,
   stats: {
     ariaLabel: 'Estadísticas de eficiencia',
     hours: {
-      value: '7hrs+',
-      label: 'Ahorradas por semana en gestión administrativa',
+      value: '1',
+      label: 'Sola plataforma para citas, servicios y reportes',
     },
     visibility: {
       value: '100%',
@@ -49,10 +49,10 @@ Gracias.`,
       badge: 'Gestión de Servicios en Vivo',
       title: 'Coordina Servicios al Instante',
       description:
-        '¿Pierdes tiempo anotando servicios en papel o tratando de recordar quién atendió a cada cliente y cómo pagó? Con nuestro sistema de gestión para barberías, registra cada servicio en segundos, asígnalo a un barbero y anota el nombre del cliente y el método de pago (efectivo, SINPE o PayPal). Cada servicio queda documentado con hora, barbero, precio, cliente y forma de pago, eliminando confusiones y cuadrando la caja al final del día.',
+        '¿Pierdes tiempo anotando servicios en papel o tratando de recordar quién atendió a cada cliente y cómo pagó? Con nuestro sistema de gestión para barberías, registra cada servicio en segundos con el nombre del cliente y el método de pago (efectivo, SINPE o PayPal). Cada servicio queda documentado con hora, barbero, precio, cliente y forma de pago, eliminando confusiones y cuadrando la caja al final del día.',
       bullets: [
         'Registra servicios de barbería en tiempo real desde cualquier dispositivo',
-        'Asigna servicios específicos a cada barbero según su especialidad',
+        'Cada servicio queda a nombre del barbero que lo registra',
         'Guarda el nombre del cliente y el método de pago en cada servicio',
         'Visualiza el progreso del día y servicios completados al instante',
       ],
@@ -114,7 +114,7 @@ Gracias.`,
       {
         title: 'Gestión Inteligente de Personal',
         description:
-          'Asigna roles, controla accesos y define especialidades para cada barbero. Gestiona múltiples ubicaciones desde un solo lugar y mantén a tu equipo organizado y motivado con métricas claras de rendimiento.',
+          'Asigna roles y controla los accesos de cada barbero. Gestiona múltiples ubicaciones desde un solo lugar y mantén a tu equipo organizado y motivado con métricas claras de rendimiento.',
       },
       {
         title: 'Operaciones Más Rápidas y Eficientes',
@@ -159,17 +159,16 @@ Gracias.`,
     badge: 'Tu Marca en la App',
     heading: 'Tu Barbería, No un Software Genérico',
     description:
-      'El nombre y el logo de tu barbería aparecen en toda la aplicación: en la barra de navegación, en la pantalla de inicio de sesión y en los correos que envía el sistema. Tu equipo entra a "tu" plataforma, no a una herramienta cualquiera.',
+      'El nombre y el logo de tu barbería aparecen en la barra de navegación en cuanto tu equipo inicia sesión. Tu equipo entra a "tu" plataforma, no a una herramienta cualquiera.',
     items: [
       {
         title: 'Logo de Tu Barbería',
-        description:
-          'Tu logo en la barra de navegación y en la pantalla de acceso, en cada dispositivo',
+        description: 'Súbelo desde la app y aparece en la barra de navegación',
       },
       {
         title: 'Nombre de Tu Negocio',
         description:
-          'El nombre de tu barbería reemplaza al del sistema en toda la app y en los correos',
+          'El nombre de tu barbería reemplaza al del sistema dentro de la app',
       },
     ],
     whiteLabel: {
@@ -177,8 +176,8 @@ Gracias.`,
       description:
         'No es un software genérico con el nombre de otra empresa. Es la plataforma de gestión de tu barbería, con tu nombre y tu logo, para tu equipo.',
       bullets: [
-        'El logo de tu barbería en la navegación y en la pantalla de acceso',
-        'El nombre de tu negocio en toda la aplicación y en los correos del sistema',
+        'El logo de tu barbería en la barra de navegación',
+        'El nombre de tu negocio en toda la aplicación',
         'Incluido en ambos planes, sin costo adicional',
       ],
       logoPlaceholderTitle: 'Tu Logo Aquí',
@@ -236,11 +235,11 @@ Gracias.`,
       },
       {
         q: '¿Qué pasa cuando termina el período pagado?',
-        a: 'La cuenta pasa a "renovación pendiente" y el acceso queda en pausa hasta que renueves. Escríbenos para coordinar el pago del siguiente período y reactivarla.',
+        a: 'La cuenta pasa a "renovación pendiente" y el acceso queda en pausa hasta que renueves. Tienes 3 días de gracia, y puedes renovar desde la misma app: haces el SINPE y subes el comprobante.',
       },
       {
         q: '¿Puedo poner la marca de mi barbería?',
-        a: 'Sí. El nombre y el logo de tu barbería aparecen en la navegación, en la pantalla de acceso y en los correos del sistema, en ambos planes y sin costo adicional.',
+        a: 'Sí. El nombre y el logo de tu barbería aparecen dentro de la app, en ambos planes y sin costo adicional. Los cambias tú desde la sección «Mi barbería».',
       },
     ],
   },
@@ -265,7 +264,7 @@ Gracias.`,
   footer: {
     developedByPrefix: 'Desarrollo por:',
     copyright:
-      '© 2026 Studio Barbershop Pro. Sistema de gestión para barberías. Todos los derechos reservados.',
+      '© 2026 Barbershop Studio App. Sistema de gestión para barberías. Todos los derechos reservados.',
   },
 };
 
@@ -276,12 +275,12 @@ const en = {
   },
   actions: {
     whatsappMessage:
-      "Hi, I'd like to learn more about Studio Barbershop Pro for my barbershop.",
+      "Hi, I'd like to learn more about Barbershop Studio App for my barbershop.",
     contactEmail: {
-      subject: 'Inquiry about Studio Barbershop Pro',
+      subject: 'Inquiry about Barbershop Studio App',
       body: `Hi,
 
-I'm interested in learning more about the Studio Barbershop Pro system for my barbershop.
+I'm interested in learning more about the Barbershop Studio App system for my barbershop.
 
 I have a few questions before signing up. Could you get in touch?
 
@@ -290,7 +289,7 @@ Thank you.`,
   },
   hero: {
     logoAlt:
-      'Studio Barbershop Pro - Professional management system for barbershops',
+      'Barbershop Studio App - Professional management system for barbershops',
     title: 'Run Your Barbershop Operations With Total Efficiency',
     description:
       'A professional operations management system for barbershops. Book appointments with no schedule clashes, log every service with its client and payment method, generate per-barber reports, and control every detail of your business from a single platform. Reclaim hours of administrative work and focus on what really matters: your clients.',
@@ -300,8 +299,8 @@ Thank you.`,
   stats: {
     ariaLabel: 'Efficiency statistics',
     hours: {
-      value: '7hrs+',
-      label: 'Saved per week on administrative work',
+      value: '1',
+      label: 'Platform for appointments, services, and reports',
     },
     visibility: {
       value: '100%',
@@ -320,10 +319,10 @@ Thank you.`,
       badge: 'Live Service Management',
       title: 'Coordinate Services Instantly',
       description:
-        "Wasting time jotting down services on paper or trying to remember who served each client and how they paid? With our barbershop management system, log every service in seconds, assign it to a barber, and record the client's name and payment method (cash, SINPE, or PayPal). Every service is logged with time, barber, price, client, and payment method, eliminating confusion and balancing the till at the end of the day.",
+        "Wasting time jotting down services on paper or trying to remember who served each client and how they paid? With our barbershop management system, log every service in seconds with the client's name and payment method (cash, SINPE, or PayPal). Every service is logged with time, barber, price, client, and payment method, eliminating confusion and balancing the till at the end of the day.",
       bullets: [
         'Log barbershop services in real time from any device',
-        'Assign specific services to each barber based on their specialty',
+        'Every service is recorded under the barber who logs it',
         "Save the client's name and payment method on every service",
         "See the day's progress and completed services instantly",
       ],
@@ -385,7 +384,7 @@ Thank you.`,
       {
         title: 'Smart Staff Management',
         description:
-          'Assign roles, control access, and define specialties for each barber. Manage multiple locations from one place and keep your team organized and motivated with clear performance metrics.',
+          'Assign roles and control access for each barber. Manage multiple locations from one place and keep your team organized and motivated with clear performance metrics.',
       },
       {
         title: 'Faster, More Efficient Operations',
@@ -430,17 +429,17 @@ Thank you.`,
     badge: 'Your Brand in the App',
     heading: 'Your Barbershop, Not Generic Software',
     description:
-      "Your barbershop's name and logo appear throughout the app: in the navigation bar, on the sign-in screen, and in the emails the system sends. Your team logs into 'your' platform, not just another tool.",
+      "Your barbershop's name and logo appear in the navigation bar as soon as your team signs in. Your team logs into 'your' platform, not just another tool.",
     items: [
       {
         title: "Your Barbershop's Logo",
         description:
-          'Your logo in the navigation bar and on the sign-in screen, on every device',
+          'Upload it from the app and it appears in the navigation bar',
       },
       {
         title: 'Your Business Name',
         description:
-          "Your barbershop's name replaces the system's across the whole app and its emails",
+          "Your barbershop's name replaces the system's inside the app",
       },
     ],
     whiteLabel: {
@@ -448,8 +447,8 @@ Thank you.`,
       description:
         "It's not generic software with another company's name on it. It's your barbershop's management platform, with your name and your logo, for your team.",
       bullets: [
-        "Your barbershop's logo in the navigation and on the sign-in screen",
-        "Your business name across the whole app and the system's emails",
+        "Your barbershop's logo in the navigation bar",
+        'Your business name across the whole app',
         'Included in both plans, at no extra cost',
       ],
       logoPlaceholderTitle: 'Your Logo Here',
@@ -507,11 +506,11 @@ Thank you.`,
       },
       {
         q: 'What happens when the paid period ends?',
-        a: 'The account moves to "renewal pending" and access is paused until you renew. Write to us to arrange payment for the next period and reactivate it.',
+        a: 'The account moves to "renewal pending" and access is paused until you renew. You get 3 days of grace, and you can renew inside the app: make the SINPE transfer and upload the receipt.',
       },
       {
         q: "Can I use my barbershop's branding?",
-        a: "Yes. Your barbershop's name and logo appear in the navigation, on the sign-in screen, and in the system's emails, on both plans and at no extra cost.",
+        a: "Yes. Your barbershop's name and logo appear inside the app, on both plans and at no extra cost. You change them yourself under “Mi barbería”.",
       },
     ],
   },
@@ -533,7 +532,7 @@ Thank you.`,
   footer: {
     developedByPrefix: 'Developed by:',
     copyright:
-      '© 2026 Studio Barbershop Pro. Barbershop management system. All rights reserved.',
+      '© 2026 Barbershop Studio App. Barbershop management system. All rights reserved.',
   },
 };
 

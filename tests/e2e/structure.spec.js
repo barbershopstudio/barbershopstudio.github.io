@@ -37,7 +37,7 @@ test('structured data is present and parses as JSON-LD', async ({ page }) => {
   const json = await page.locator('#structured-data').textContent();
   const data = JSON.parse(json);
   expect(data['@type']).toBe('SoftwareApplication');
-  expect(data.name).toBe('Studio Barbershop Pro');
+  expect(data.name).toBe('Barbershop Studio App');
 });
 
 test('structured data carries no fabricated aggregateRating', async ({

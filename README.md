@@ -1,10 +1,10 @@
-# Studio Barbershop Pro - Landing Page
+# Barbershop Studio App - Landing Page
 
 [![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-Marketing landing page for **Studio Barbershop Pro**, a barbershop management SaaS. This repo is the static frontend only — it does not contain the management system itself. Content is in Spanish by default (Costa Rica locale, `es-CR`), with a client-side English toggle.
+Marketing landing page for **Barbershop Studio App**, a barbershop management SaaS. This repo is the static frontend only — it does not contain the management system itself. Content is in Spanish by default (Costa Rica locale, `es-CR`), with a client-side English toggle.
 
 ## Tech Stack
 
@@ -72,7 +72,7 @@ Private and proprietary. All rights reserved.
 
 ## Contact
 
-**Studio Barbershop Pro**
+**Barbershop Studio App**
 
 - Email: [contact.barbershop.studio@gmail.com](mailto:contact.barbershop.studio@gmail.com)
 - WhatsApp: [+506 8852-7576](https://wa.me/50688527576)

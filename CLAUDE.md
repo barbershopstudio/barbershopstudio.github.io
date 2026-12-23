@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Marketing landing page for Studio Barbershop Pro, a barbershop management SaaS. This repo is the static frontend only — it does not contain the management system itself. Content is in Spanish by default (Costa Rica locale, `es-CR`), with a client-side English toggle.
+Marketing landing page for Barbershop Studio App, a barbershop management SaaS. This repo is the static frontend only — it does not contain the management system itself. Content is in Spanish by default (Costa Rica locale, `es-CR`), with a client-side English toggle.
 
 Plain HTML, CSS, and JavaScript — no framework, no build step. The entire site was migrated off Next.js/React (see git history) once it became clear the static export it produced was already just `index.html` plus a two-value locale toggle.
 

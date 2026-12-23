@@ -27,7 +27,7 @@ test('the WhatsApp card links straight to wa.me with the right message', async (
   expect(href).toBe(
     'https://wa.me/50688527576?text=' +
       encodeURIComponent(
-        'Hola, me interesa conocer más sobre Studio Barbershop Pro para mi barbería.'
+        'Hola, me interesa conocer más sobre Barbershop Studio App para mi barbería.'
       )
   );
 });
@@ -41,7 +41,7 @@ test('the email card links to a mailto with the original inquiry text', async ({
     /^mailto:contact\.barbershop\.studio@gmail\.com\?subject=/
   );
   expect(href).toContain(
-    encodeURIComponent('Consulta sobre Studio Barbershop Pro')
+    encodeURIComponent('Consulta sobre Barbershop Studio App')
   );
 });
 
@@ -64,7 +64,7 @@ test('contact links update to English copy after switching locale', async ({
   expect(href).toBe(
     'https://wa.me/50688527576?text=' +
       encodeURIComponent(
-        "Hi, I'd like to learn more about Studio Barbershop Pro for my barbershop."
+        "Hi, I'd like to learn more about Barbershop Studio App for my barbershop."
       )
   );
 });

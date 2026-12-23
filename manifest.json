@@ -1,6 +1,6 @@
 {
-  "name": "Studio Barbershop Pro - Sistema de Gestión para Barberías",
-  "short_name": "Studio Barbershop Pro",
+  "name": "Barbershop Studio App - Sistema de Gestión para Barberías",
+  "short_name": "Barbershop Studio App",
   "description": "Plataforma profesional de gestión operativa para barberías. Coordina servicios en tiempo real, gestiona tu equipo y genera reportes automáticos.",
   "start_url": "/",
   "display": "standalone",
